@@ -1,0 +1,14 @@
+header:
+    connecting: 'جاري الربط'
+    success: 'تم ربط الحساب «%name%» بنجاح!'
+    register: 'إنشاء حساب باستخدام «%name%»'
+    registration_success: 'تم تسجيل الحساب «%username%» وربطه بنجاح!'
+
+connect:
+    confirm:
+        cancel: 'إلغاء'
+        submit: 'ربط الحساب'
+        text: 'هل أنت متأكد أنك تريد ربط حسابك «%name%» في %service% بحسابك الحالي؟'
+    registration:
+        cancel: 'إلغاء'
+        submit: 'تسجيل الحساب'
